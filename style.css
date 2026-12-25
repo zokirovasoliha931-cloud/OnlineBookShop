@@ -1,0 +1,339 @@
+
+/* Umumiy sozlamalar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf8f5;
+    color: #252525;
+}
+
+/* Header */
+header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #252525;
+    text-decoration: none;
+}
+
+.logo span,
+footer span {
+    color: #c58b52;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c58b52;
+}
+
+.header-btn {
+    background: #c58b52;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.subtitle {
+    color: #c58b52;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #c58b52;
+}
+
+.description {
+    color: #777;
+    line-height: 1.8;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #252525;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #c58b52;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Categories */
+.categories {
+    padding: 50px 8%;
+    text-align: center;
+    background: white;
+}
+
+.categories h2 {
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.category {
+    padding: 18px 25px;
+    background: #faf3e9;
+    border-radius: 10px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.category:hover {
+    background: #c58b52;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Books */
+.books {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title p {
+    color: #c58b52;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+.book-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.book-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.book-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.book-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.book-card p {
+    color: #888;
+    font-size: 13px;
+}
+
+.price {
+    color: #c58b52;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.book-card button,
+.contact button {
+    border: none;
+    background: #252525;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-card button:hover,
+.contact button:hover {
+    background: #c58b52;
+}
+
+/* About */
+.about {
+    padding: 80px 12%;
+    background: #f2e8db;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p:last-child {
+    max-width: 650px;
+    margin: auto;
+    color: #666;
+    line-height: 1.9;
+}
+
+/* Contact */
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.contact-info p a {
+    color: #c58b52;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background: #252525;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    color: #aaa;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* Telefon va planshet uchun */
+@media (max-width: 900px) {
+    .book-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .header-btn {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .book-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2,
+    .about h2 {
+        font-size: 27px;
+    }
+}

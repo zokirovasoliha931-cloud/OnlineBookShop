@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Story | Barcha kitoblar</title>
+    <link rel="stylesheet" href="books.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <a href="./index.html" class="logo">Book<span>Story.</span></a>
+
+    <nav>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="books.html" class="active">Kitoblar</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+
+    <div class="cart">
+        🛒 Savatcha (<span id="cart-count">0</span>)
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="page-hero">
+    <p>BOOK STORY KITOBLAR OLAMI</p>
+    <h1>Barcha <span>Kitoblar</span></h1>
+    <p>O'zingiz yoqtirgan kitobni toping va yangi olamni kashf eting!</p>
+</section>
+
+<!-- SEARCH -->
+<section class="search-section">
+    <input type="text" id="searchInput"
+        placeholder="Kitob nomi yoki muallifni qidiring...">
+    <button onclick="searchBooks()">Qidirish</button>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+    <button class="category active" onclick="filterBooks('all', this)">Barcha kitoblar</button>
+    <button class="category" onclick="filterBooks('classic', this)">Klassik adabiyot</button>
+    <button class="category" onclick="filterBooks('fiction', this)">Badiiy adabiyot</button>
+    <button class="category" onclick="filterBooks('psychology', this)">Psixologiya</button>
+    <button class="category" onclick="filterBooks('business', this)">Biznes</button>
+    <button class="category" onclick="filterBooks('science', this)">Ilm-fan</button>
+</section>
+
+<!-- BOOKS -->
+<section class="books-section">
+
+    <div class="books-heading">
+        <div>
+            <p>BIZNING KUTUBXONAMIZ</p>
+            <h2>Barcha kitoblar</h2>
+        </div>
+
+        <span id="book-count">12 ta kitob mavjud</span>
+    </div>
+
+    <div class="book-container" id="bookContainer">
+
+        <div class="book-card" data-category="classic">
+            <img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="Buyuk Getsbi">
+            <span>Klassik adabiyot</span>
+            <h3>Buyuk Getsbi</h3>
+            <p>Frensis Skott Fitsjerald</p>
+            <div class="price">165 000 so'm</div>
+            <button onclick="addToCart('Buyuk Getsbi')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="fiction">
+            <img src="https://covers.openlibrary.org/b/isbn/9780307474278-L.jpg" alt="Alkimyogar">
+            <span>Badiiy adabiyot</span>
+            <h3>Alkimyogar</h3>
+            <p>Paulo Koelo</p>
+            <div class="price">145 000 so'm</div>
+            <button onclick="addToCart('Alkimyogar')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="psychology">
+            <img src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg" alt="Odatlar kuchi">
+            <span>Psixologiya</span>
+            <h3>Odatlar kuchi</h3>
+            <p>Charlz Daxigg</p>
+            <div class="price">180 000 so'm</div>
+            <button onclick="addToCart('Odatlar kuchi')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="fiction">
+            <img src="https://covers.openlibrary.org/b/isbn/9780141036144-L.jpg" alt="1984">
+            <span>Badiiy adabiyot</span>
+            <h3>1984</h3>
+            <p>Jorj Oruell</p>
+            <div class="price">135 000 so'm</div>
+            <button onclick="addToCart('1984')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="classic">
+            <img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" alt="Molxona">
+            <span>Klassik adabiyot</span>
+            <h3>Molxona</h3>
+            <p>Jorj Oruell</p>
+            <div class="price">125 000 so'm</div>
+            <button onclick="addToCart('Molxona')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="classic">
+            <img src="https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg" alt="Mazaxchini o'ldirish">
+            <span>Klassik adabiyot</span>
+            <h3>Masxaraboz qushini o'ldirish</h3>
+            <p>Harper Li</p>
+            <div class="price">155 000 so'm</div>
+            <button onclick="addToCart('Masxaraboz qushini o‘ldirish')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="science">
+            <img src="https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg" alt="Vaqtning qisqacha tarixi">
+            <span>Ilm-fan</span>
+            <h3>Vaqtning qisqacha tarixi</h3>
+            <p>Stiven Xoking</p>
+            <div class="price">175 000 so'm</div>
+            <button onclick="addToCart('Vaqtning qisqacha tarixi')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="classic">
+            <img src="https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg" alt="Andisha va g'urur">
+            <span>Klassik adabiyot</span>
+            <h3>Andisha va g'urur</h3>
+            <p>Jeyn Ostin</p>
+            <div class="price">140 000 so'm</div>
+            <button onclick="addToCart('Andisha va g‘urur')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="business">
+            <img src="https://covers.openlibrary.org/b/isbn/9780307465351-L.jpg" alt="Lean Startup">
+            <span>Biznes</span>
+            <h3>Lean Startup</h3>
+            <p>Erik Ris</p>
+            <div class="price">195 000 so'm</div>
+            <button onclick="addToCart('Lean Startup')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="psychology">
+            <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atom odatlar">
+            <span>Psixologiya</span>
+            <h3>Atom odatlar</h3>
+            <p>Jeyms Klir</p>
+            <div class="price">185 000 so'm</div>
+            <button onclick="addToCart('Atom odatlar')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="business">
+            <img src="https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg" alt="Boy ota kambag'al ota">
+            <span>Biznes</span>
+            <h3>Boy ota, kambag'al ota</h3>
+            <p>Robert Kiyosaki</p>
+            <div class="price">170 000 so'm</div>
+            <button onclick="addToCart('Boy ota, kambag‘al ota')">Savatchaga qo'shish +</button>
+        </div>
+
+        <div class="book-card" data-category="fiction">
+            <img src="https://covers.openlibrary.org/b/isbn/9780439023481-L.jpg" alt="Ochlik o'yinlari">
+            <span>Badiiy adabiyot</span>
+            <h3>Ochlik o'yinlari</h3>
+            <p>Syuzen Kollinz</p>
+            <div class="price">160 000 so'm</div>
+            <button onclick="addToCart('Ochlik o‘yinlari')">Savatchaga qo'shish +</button>
+        </div>
+
+    </div>
+
+    <p id="noResults">Kechirasiz, bunday kitob topilmadi!</p>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>Book Story haqida</h2>
+    <p>
+        Book Story — kitobsevarlar uchun yaratilgan
+        zamonaviy kitoblar do'koni. Biz bilan yangi
+        bilimlar va ajoyib hikoyalar olamiga sayohat qiling!
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <h2>Book<span>Story.</span></h2>
+    <p>© 2026 Book Story. Barcha huquqlar himoyalangan.</p>
+    <p>Aloqa: info@bookstory.uz</p>
+</footer>
+
+<script>
+    let cartCount = 0;
+
+    function addToCart(bookName) {
+        cartCount++;
+        document.getElementById("cart-count").innerText = cartCount;
+        alert(bookName + " savatchaga qo'shildi!");
+    }
+
+    function filterBooks(category, button) {
+        let books = document.querySelectorAll(".book-card");
+
+        document.querySelectorAll(".category").forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        let visible = 0;
+
+        books.forEach(book => {
+            if (category === "all" || book.dataset.category === category) {
+                book.style.display = "block";
+                visible++;
+            } else {
+                book.style.display = "none";
+            }
+        });
+
+        updateCount(visible);
+
+        document.getElementById("noResults").style.display =
+            visible === 0 ? "block" : "none";
+    }
+
+    function searchBooks() {
+        let search = document.getElementById("searchInput")
+            .value.toLowerCase();
+
+        let books = document.querySelectorAll(".book-card");
+        let visible = 0;
+
+        books.forEach(book => {
+            if (book.innerText.toLowerCase().includes(search)) {
+                book.style.display = "block";
+                visible++;
+            } else {
+                book.style.display = "none";
+            }
+        });
+
+        document.querySelectorAll(".category").forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        updateCount(visible);
+
+        document.getElementById("noResults").style.display =
+            visible === 0 ? "block" : "none";
+    }
+
+    document.getElementById("searchInput")
+        .addEventListener("input", searchBooks);
+
+    function updateCount(count) {
+        document.getElementById("book-count").innerText =
+            count + " ta kitob mavjud";
+    }
+</script>
+
+</body>
+</html>
